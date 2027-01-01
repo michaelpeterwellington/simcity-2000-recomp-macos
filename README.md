@@ -31,6 +31,7 @@ Only one `SIMCITY.EXE` is supported, and `build.sh` checks for it (SHA-256 `f7a5
 - The first start copies the game to `~/Library/Application Support/SimCity 2000/game`. Saved cities go in its `CITIES` folder unless you pick another place.
 - Cmd works as Ctrl did. Ctrl-click is a right click.
 - Movies aren't supported. The game starts at the Maxis Presents picture, without the opening movie.
+- If the game crashes, it leaves `last crash.txt` in `~/Library/Application Support/SimCity 2000`.
 - Printing isn't supported, and the Urban Renewal Kit isn't included.
 
 ## Bugs of the original that are fixed
@@ -43,6 +44,8 @@ These are ported from [sc2kfix](https://github.com/sc2kfix/sc2kfix), which docum
 - Removed signs are cleared, and cancelling the sign dialog leaves nothing behind.
 - The Maxis Presents picture, the signs' font, and the city centre marker on the Land Value map.
 - "Add All Inventions" in the debug menu works.
+
+One more isn't from sc2kfix: the toolbar could crash the game if it lost the mouse while a button was down.
 
 Set `SC2K_NOFIXES=1` to run without the ones in `src/fixes.c`. sc2kfix has many more fixes that aren't here. This project isn't connected to sc2kfix; please don't report its problems there.
 

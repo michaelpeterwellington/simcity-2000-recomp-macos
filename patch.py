@@ -8,6 +8,8 @@ the bytes it replaces, and its instructions are listed afresh in the function ca
 import json, struct, sys
 import capstone
 P = [
+    # the toolbar loses the mouse: forget the button, don't redraw button -1
+    (0x424CEA, 'eb1f', 'eb35'),
     # start at the Maxis Presents picture, not the movie, which needs the CD
     (0x4051C7, 'c7812403000010000000', 'c7812403000001000000'),
     # the City Map's "city centre" marker on the Land Value tab tested an orphaned variable
