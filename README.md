@@ -65,3 +65,7 @@ Set `SC2K_NOFIXES=1` to run without the ones in `src/fixes.c`. sc2kfix has many 
 - [sc2kfix](https://github.com/sc2kfix/sc2kfix) by the OpenCity Foundation (MIT): the bug fixes.
 
 Their licences are in `LICENSES/`. The Mac code here was written with Claude. SimCity 2000 is © Maxis / Electronic Arts, who have nothing to do with this project.
+
+## Licence
+
+The code in this repository is under the MIT licence, in `LICENSE`. That doesn't cover SimCity 2000 itself, or anything built from it.
