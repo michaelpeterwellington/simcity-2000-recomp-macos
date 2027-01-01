@@ -1,0 +1,10 @@
+game/
+build/
+upstream/
+.venv/
+*.app/
+*.iso
+*.ISO
+*.sc2
+*.SC2
+.DS_Store
