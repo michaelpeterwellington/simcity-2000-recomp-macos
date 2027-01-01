@@ -8,6 +8,8 @@ the bytes it replaces, and its instructions are listed afresh in the function ca
 import json, struct, sys
 import capstone
 P = [
+    # start at the Maxis Presents picture, not the movie, which needs the CD
+    (0x4051C7, 'c7812403000010000000', 'c7812403000001000000'),
     # the City Map's "city centre" marker on the Land Value tab tested an orphaned variable
     (0x487B37, '66833dd0c44c0007', '66833d04a44c0007'),
     # cancelling the sign dialog left an orphaned label

@@ -2,7 +2,7 @@
 # package.sh: makes "SimCity 2000.app" from build/sc2k and your game files in game/
 set -e; cd ${0:a:h}; A="build/app/SimCity 2000.app"; rm -rf build/app; mkdir -p $A/Contents/{MacOS,Resources,Frameworks}
 cp build/sc2k "$A/Contents/MacOS/SimCity 2000"; cp -R game LICENSES $A/Contents/Resources/; chmod -R u+w $A/Contents/Resources
-.venv/bin/python icon.py game/SIMCITY.EXE build/app/icon.iconset; iconutil -c icns -o $A/Contents/Resources/icon.icns build/app/icon.iconset
+.venv/bin/python icon.py game/SIMCITY.EXE build/app/icon.iconset; iconutil -c icns -o $A/Contents/Resources/icon.icns build/app/icon.iconset; rm -r build/app/icon.iconset
 fix() { local d n s; for d in $(otool -L $1 | awk 'NR>1&&/homebrew|@rpath|@loader_path/{print $1}'); do n=${d:t}; [[ $n == ${1:t} ]] && continue
   if [[ ! -e $A/Contents/Frameworks/$n ]]; then s=$d; [[ -e $s ]] || s=/opt/homebrew/lib/$n; cp -L $s $A/Contents/Frameworks/$n; chmod u+w $A/Contents/Frameworks/$n; install_name_tool -id @rpath/$n $A/Contents/Frameworks/$n 2>/dev/null; fix $A/Contents/Frameworks/$n; fi
   install_name_tool -change $d @rpath/$n $1 2>/dev/null; done }

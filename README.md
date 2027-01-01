@@ -30,7 +30,7 @@ Only one `SIMCITY.EXE` is supported, and `build.sh` checks for it (SHA-256 `f7a5
 
 - The first start copies the game to `~/Library/Application Support/SimCity 2000/game`. Saved cities go in its `CITIES` folder unless you pick another place.
 - Cmd works as Ctrl did. Ctrl-click is a right click.
-- Movies aren't supported. The game says the CD-ROM wasn't found and carries on.
+- Movies aren't supported. The game starts at the Maxis Presents picture, without the opening movie.
 - Printing isn't supported, and the Urban Renewal Kit isn't included.
 
 ## Bugs of the original that are fixed
